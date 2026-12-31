@@ -15,7 +15,7 @@ project-roadmap
 
 ## Restrictions
 
-- cannot modify Loop Contract
+- cannot unilaterally change the selected contract while carrying out an assigned Task
 - cannot redefine Launcher
 - cannot redefine Executor
 

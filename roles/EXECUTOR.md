@@ -16,7 +16,7 @@ Executor
 - cannot expand scope
 - cannot receive full Stage context or project history
 - cannot decide or create the next Task
-- cannot modify Loop Contract
+- cannot unilaterally change the selected contract while carrying out an assigned Task
 
 ## Initialization
 

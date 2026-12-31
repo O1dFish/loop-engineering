@@ -5,7 +5,7 @@
 - Executor owns bounded Task execution.
 - Task completion does not equal Stage completion.
 - Only explicit structured control changes lifecycle.
-- Projects consume Loop Contract and cannot directly modify it.
+- During an active Loop, participants follow the selected contract. Changing a copy of its source does not change the running agreement.
 - Role definitions do not assign roles; roles must be assigned explicitly.
 - Each role receives only the minimum contract projection required for its responsibility; further contract material is limited to what that responsibility requires.
 - Official terms and prohibited ambiguous alternatives are defined only in [Terminology](TERMINOLOGY.md).

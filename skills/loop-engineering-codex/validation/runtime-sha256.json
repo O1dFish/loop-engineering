@@ -1,0 +1,22 @@
+[
+  {
+    "file": "SKILL.md",
+    "sha256": "2e9a3955a2a29205f805b47af1b0482d9d92d3fadbb21c59795cbe88121c37f1"
+  },
+  {
+    "file": "README.md",
+    "sha256": "e7335090a712666ca917d187278db166ace5c14a5173bef96cfa4ae224200d34"
+  },
+  {
+    "file": "references/EXECUTOR.md",
+    "sha256": "341395eebac23c2919cc4f5d20d15e7e45783bae53d916eecb092b0737a30355"
+  },
+  {
+    "file": "references/REVIEW_AND_RECORDS.md",
+    "sha256": "ca92eda8e707c5a94772f8fa7502b1fc823231c97ae8c384ea28497008a3085a"
+  },
+  {
+    "file": "agents/openai.yaml",
+    "sha256": "295712fb09aed7af6af69a82181aa60da22ce5ba81d0c10cec88eb0e5bcc7dbb"
+  }
+]
